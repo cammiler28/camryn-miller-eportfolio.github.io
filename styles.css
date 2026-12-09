@@ -251,6 +251,21 @@ section p:last-child { margin-bottom: 0; }
   border-radius: var(--radius);
 }
 
+.event-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 10px 0 0;
+}
+
+.event-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
 .event-meta {
   margin: 0 0 8px;
   font-size: 0.9rem;
