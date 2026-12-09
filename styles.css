@@ -266,6 +266,14 @@ section p:last-child { margin-bottom: 0; }
   border-radius: var(--radius);
 }
 
+.event-gallery.landscape {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.event-gallery.landscape img {
+  aspect-ratio: 3 / 2;
+}
+
 .event-meta {
   margin: 0 0 8px;
   font-size: 0.9rem;
